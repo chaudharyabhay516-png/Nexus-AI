@@ -15,29 +15,7 @@ st.set_page_config(
 )
 
 st.markdown("""
-<style>
-.stApp {
-    background: linear-gradient(135deg, #050916, #101b35);
-    color: #e2e8f0;
-}
-[data-testid="stSidebar"] {
-    background: #0b1224;
-}
-[data-testid="stMetric"] {
-    background: #111c30;
-    border: 1px solid #2563eb;
-    border-radius: 15px;
-    padding: 18px;
-}
-h1, h2, h3 {
-    color: #38bdf8 !important;
-}
-.stButton > button {
-    background: #2563eb;
-    color: white;
-    border-radius: 10px;
-}
-</style>
+<style>[data-testid=stMetric]{border:1px solid #38bdf8;border-radius:15px;padding:18px;}</style>
 """, unsafe_allow_html=True)
 
 st.sidebar.title("🧠 NEXUS AI")
