@@ -206,74 +206,8 @@ elif page == "Agent Monitoring":
 
 
 elif page == "AI Assistant":
-
-    st.header("Nexus Intelligent Assistant")
-
-    st.caption(
-        "Answers based on saved project results."
-    )
-
-    knowledge = [
-        f"Dataset contains {len(df)} records.",
-
-        f"Best model is {performance['Model'].iloc[0]}.",
-
-        f"Model R2 score is {performance['R2 Score'].iloc[0]:.4f}.",
-
-        f"Model RMSE is {performance['RMSE'].iloc[0]:.4f}.",
-
-        f"Detected anomalies: "
-        f"{(anomalies['Anomaly'] == 'Anomaly').sum()}.",
-
-        f"Features requiring drift review: "
-        f"{(drift['Status'] == 'Review Required').sum()}.",
-
-        "Nexus AI uses eight specialized agents."
-    ]
-
-    vectorizer = TfidfVectorizer(
-        stop_words="english"
-    )
-
-    vectors = vectorizer.fit_transform(knowledge)
-
-    if "messages" not in st.session_state:
-        st.session_state.messages = []
-
-    for message in st.session_state.messages:
-
-        with st.chat_message(message["role"]):
-            st.write(message["content"])
-
-    question = st.chat_input(
-        "Ask Nexus AI about your project..."
-    )
-
-    if question:
-
-        scores = cosine_similarity(
-            vectorizer.transform([question]),
-            vectors
-        )[0]
-
-        answer = (
-            knowledge[scores.argmax()]
-            if scores.max() >= 0.10
-            else "This question is not covered by my knowledge base."
-        )
-
-        st.session_state.messages.append({
-            "role": "user",
-            "content": question
-        })
-
-        st.session_state.messages.append({
-            "role": "assistant",
-            "content": answer
-        })
-
-        st.rerun()
-
+    from rag_assistant import render_rag
+    render_rag(BASE)
 
 elif page == "AutoML Studio":
 
