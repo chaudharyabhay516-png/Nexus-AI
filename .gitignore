@@ -1,0 +1,10 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.bak
+.env
+.venv/
+.streamlit/secrets.toml
+uploads/
+private/
+notebook_outputs/

@@ -1,0 +1,15 @@
+Feature,Drift Score,Status
+season,0.5313,Review Required
+yr,0.625,Review Required
+mnth,0.7277,Review Required
+holiday,0.0066,Stable
+weekday,0.002,Stable
+workingday,0.0047,Stable
+weathersit,0.0605,Stable
+temp,0.0914,Stable
+atemp,0.0861,Stable
+hum,0.1549,Stable
+windspeed,0.1583,Stable
+day_of_month,0.0422,Stable
+day_of_year,0.75,Review Required
+quarter,0.6216,Review Required

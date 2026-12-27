@@ -1,0 +1,87 @@
+[theme]
+base = "dark"
+primaryColor = "#38BDF8"
+backgroundColor = "#050916"
+secondaryBackgroundColor = "#111C30"
+textColor = "#F1F5F9"# Nexus AI 2.0
+
+## Multi-Agent Data Science Platform
+
+![Python](https://img.shields.io/badge/Python-blue)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-orange)
+![Streamlit](https://img.shields.io/badge/Streamlit-red)
+![AutoML](https://img.shields.io/badge/AutoML-green)
+
+## Project Overview
+
+Nexus AI is an end-to-end data science platform
+that integrates specialized agents, automated
+machine learning, data monitoring, SQL analytics
+and an interactive web application.
+
+## Key Features
+
+- Eight specialized data science agents
+- Automated Exploratory Data Analysis
+- AutoML classification and regression
+- Automatic model selection
+- Data drift monitoring
+- Anomaly detection
+- SQL database integration
+- Retrieval-based AI assistant
+- CSV and Excel dataset support
+- Interactive analytics dashboard
+- Automated analysis reports
+
+## Technology Stack
+
+- Python
+- Pandas and NumPy
+- Scikit-learn
+- SciPy
+- SQLite
+- Streamlit
+- Jupyter Notebook
+- Matplotlib and Seaborn
+
+## Installation
+
+    pip install -r requirements.txt
+
+## Run the Application
+
+    python -m streamlit run app.py
+
+## Dataset
+
+UCI Bike Sharing Dataset
+
+Fanaee-T, H. (2013). Bike Sharing.
+UCI Machine Learning Repository.
+
+https://doi.org/10.24432/C5W894
+
+License: CC BY 4.0
+
+https://creativecommons.org/licenses/by/4.0/
+
+This project includes cleaned daily data
+and derived analytical results.
+
+## Limitations
+
+This project is an educational prototype.
+The agents are Python-based specialized modules.
+The AI assistant uses TF-IDF retrieval.
+Historical model performance does not guarantee
+future forecasting accuracy.
+
+## Developer
+
+Abhay Chaudhary
+
+MCA - Generative AI
+
+SRM Institute of Science and Technology
+
+GitHub: https://github.com/chaudharyabhay516-png
